@@ -1,10 +1,11 @@
 {
   "athlete_id": 37902018,
   "week": "2026-W48",
-  "total_moving_time_seconds": 4999,
-  "activity_count": 2,
+  "total_moving_time_seconds": 11693,
+  "activity_count": 4,
   "by_type": {
-    "Run": 4999
+    "Tennis": 3277,
+    "Run": 8416
   },
-  "updated_at": "2026-11-28T11:00:14.557346+00:00"
+  "updated_at": "2026-11-29T11:09:43.574841+00:00"
 }
