@@ -1,12 +1,12 @@
 {
   "athlete_id": 5157903,
   "week": "2026-W49",
-  "total_moving_time_seconds": 11123,
-  "activity_count": 4,
+  "total_moving_time_seconds": 13891,
+  "activity_count": 5,
   "by_type": {
+    "Run": 5737,
     "VirtualRide": 5879,
-    "Swim": 2275,
-    "Run": 2969
+    "Swim": 2275
   },
-  "updated_at": "2026-12-03T01:12:26.692358+00:00"
+  "updated_at": "2026-12-04T03:40:31.600358+00:00"
 }
