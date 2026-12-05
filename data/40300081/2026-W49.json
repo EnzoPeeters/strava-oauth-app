@@ -1,12 +1,12 @@
 {
   "athlete_id": 40300081,
   "week": "2026-W49",
-  "total_moving_time_seconds": 17123,
-  "activity_count": 4,
+  "total_moving_time_seconds": 20713,
+  "activity_count": 5,
   "by_type": {
+    "Run": 5373,
     "RockClimbing": 5350,
-    "WeightTraining": 9990,
-    "Run": 1783
+    "WeightTraining": 9990
   },
-  "updated_at": "2026-12-04T03:40:33.779266+00:00"
+  "updated_at": "2026-12-05T11:16:59.331560+00:00"
 }
