@@ -1,8 +1,10 @@
 {
   "athlete_id": 10994239,
   "week": "2026-W49",
-  "total_moving_time_seconds": 0,
-  "activity_count": 0,
-  "by_type": {},
-  "updated_at": "2026-12-05T11:17:00.022839+00:00"
+  "total_moving_time_seconds": 2639,
+  "activity_count": 1,
+  "by_type": {
+    "Run": 2639
+  },
+  "updated_at": "2026-12-06T11:03:14.582943+00:00"
 }
