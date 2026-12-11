@@ -1,10 +1,10 @@
 {
   "athlete_id": 40300081,
   "week": "2026-W50",
-  "total_moving_time_seconds": 5217,
-  "activity_count": 1,
+  "total_moving_time_seconds": 10655,
+  "activity_count": 2,
   "by_type": {
-    "WeightTraining": 5217
+    "WeightTraining": 10655
   },
-  "updated_at": "2026-12-10T17:24:25.267536+00:00"
+  "updated_at": "2026-12-11T18:47:51.994769+00:00"
 }
