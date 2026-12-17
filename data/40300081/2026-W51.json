@@ -1,11 +1,11 @@
 {
   "athlete_id": 40300081,
   "week": "2026-W51",
-  "total_moving_time_seconds": 8647,
-  "activity_count": 2,
+  "total_moving_time_seconds": 14032,
+  "activity_count": 3,
   "by_type": {
-    "Run": 3466,
-    "WeightTraining": 5181
+    "WeightTraining": 10566,
+    "Run": 3466
   },
-  "updated_at": "2026-12-16T13:48:02.555188+00:00"
+  "updated_at": "2026-12-17T08:59:43.576097+00:00"
 }
