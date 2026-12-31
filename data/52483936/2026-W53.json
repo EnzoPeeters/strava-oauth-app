@@ -1,10 +1,10 @@
 {
   "athlete_id": 52483936,
   "week": "2026-W53",
-  "total_moving_time_seconds": 5025,
-  "activity_count": 1,
+  "total_moving_time_seconds": 10019,
+  "activity_count": 2,
   "by_type": {
-    "Snowboard": 5025
+    "Snowboard": 10019
   },
-  "updated_at": "2026-12-30T10:02:35.011573+00:00"
+  "updated_at": "2026-12-31T09:56:05.568786+00:00"
 }
