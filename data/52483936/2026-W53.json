@@ -1,11 +1,12 @@
 {
   "athlete_id": 52483936,
   "week": "2026-W53",
-  "total_moving_time_seconds": 12031,
-  "activity_count": 3,
+  "total_moving_time_seconds": 14084,
+  "activity_count": 4,
   "by_type": {
+    "TrailRun": 2053,
     "Run": 2012,
     "Snowboard": 10019
   },
-  "updated_at": "2027-01-01T10:25:29.220026+00:00"
+  "updated_at": "2027-01-02T09:43:03.005143+00:00"
 }
